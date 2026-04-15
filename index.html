@@ -1,7 +1,8 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>My Amazon Store</title>
+    <title>Top Amazon Finds</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- Meta Pixel Code -->
     <script>
@@ -29,18 +30,125 @@
         <img height="1" width="1" style="display:none"
         src="https://www.facebook.com/tr?id=1206247537787970&ev=PageView&noscript=1"/>
     </noscript>
-    <!-- End Meta Pixel Code -->
 
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f5f5f5;
+            text-align: center;
+        }
+        .header {
+            background: #232f3e;
+            color: white;
+            padding: 30px 20px;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+        .section {
+            margin: 20px;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            margin: 15px auto;
+            border-radius: 10px;
+            max-width: 350px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        .card h2 {
+            font-size: 20px;
+        }
+        .btn {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 12px 20px;
+            background: #ff9900;
+            color: black;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+    </style>
 </head>
 
 <body>
-    <h1>Welcome to My Amazon Store</h1>
 
-    <a href="YOUR_AMAZON_AFFILIATE_LINK"
-       target="_blank"
-       onclick="fbq('track', 'ViewContent');">
-       View Product
-    </a>
+    <div class="header">
+        <h1>🔥 Top Amazon Finds Under Budget</h1>
+        <p>Handpicked premium products you’ll love</p>
+    </div>
+
+    <!-- Tech Section -->
+    <div class="section">
+        <div class="card">
+            <h2>🔋 Tech Essentials</h2>
+            <p>Power banks, gadgets & smart tech</p>
+            <a href="https://amzn.in/d/01e9AwUW"
+               target="_blank"
+               class="btn"
+               onclick="fbq('track', 'ViewContent');">
+               Explore Tech
+            </a>
+        </div>
+    </div>
+
+    <!-- Fashion Section -->
+    <div class="section">
+        <div class="card">
+            <h2>👗 Trending Fashion</h2>
+            <p>Latest styles & daily wear essentials</p>
+            <a href="https://amzn.in/d/01e9AwUW"
+               target="_blank"
+               class="btn"
+               onclick="fbq('track', 'ViewContent');">
+               Shop Fashion
+            </a>
+        </div>
+    </div>
+
+    <!-- Home Section -->
+    <div class="section">
+        <div class="card">
+            <h2>🏠 Home Essentials</h2>
+            <p>Smart & useful home products</p>
+            <a href="https://amzn.in/d/01e9AwUW"
+               target="_blank"
+               class="btn"
+               onclick="fbq('track', 'ViewContent');">
+               View Home Products
+            </a>
+        </div>
+    </div>
+
+    <!-- Kids Section -->
+    <div class="section">
+        <div class="card">
+            <h2>🎁 Kids Corner</h2>
+            <p>Fun, learning & gifting options</p>
+            <a href="https://amzn.in/d/01e9AwUW"
+               target="_blank"
+               class="btn"
+               onclick="fbq('track', 'ViewContent');">
+               Explore Kids
+            </a>
+        </div>
+    </div>
+
+    <!-- Main Store Button -->
+    <div class="section">
+        <div class="card">
+            <h2>🛒 Visit Full Store</h2>
+            <a href="https://amzn.in/d/01e9AwUW"
+               target="_blank"
+               class="btn"
+               onclick="fbq('track', 'ViewContent');">
+               Go to Amazon Storefront
+            </a>
+        </div>
+    </div>
 
 </body>
 </html>
